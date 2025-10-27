@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Ignore all virtual environments
+**/venv/
+**/.venv/
+
+**/.env/
+
+
+swot_project/swot_server/venv/
+swot_project/swot_server/analysis_results/
+swot_project/swot_server/pdf_reports/
+swot_project/swot_mcp/.venv/
+
+
+# Ignore venv in swot_mcp
+swot_project/swot_mcp/.venv/.env
+**/.env
+*.env

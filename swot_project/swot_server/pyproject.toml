@@ -1,0 +1,16 @@
+[project]
+name = "smot-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "flask>=3.1.2",
+    "fpdf>=1.7.2",
+    "gunicorn>=23.0.0",
+    "ipykernel>=7.0.1",
+    "matplotlib>=3.10.7",
+    "pandas>=2.3.3",
+    "requests>=2.32.5",
+    "transformers>=4.57.1",
+]

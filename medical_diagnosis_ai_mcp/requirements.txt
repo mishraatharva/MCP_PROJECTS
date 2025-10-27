@@ -1,0 +1,9 @@
+fastapi
+pydantic
+dotenv
+langchain-community
+langchain-groq
+requests
+beautifulsoup4
+python-dotenv
+unicorn

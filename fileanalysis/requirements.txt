@@ -1,0 +1,13 @@
+fastmcp
+PyMuPDF
+streamlit
+pydantic
+pandas
+langchain-community
+langchain-groq
+requests
+# beautifulsoup4
+python-dotenv
+plotly
+matplotlib
+# unicorn
